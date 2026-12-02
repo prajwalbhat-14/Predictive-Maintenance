@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.py[cod]
+models/*.joblib
+models/metrics.json
+.streamlit/
+logs/
+frontend/node_modules/
+frontend/dist/
