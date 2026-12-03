@@ -101,6 +101,7 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid 
 .model-error{margin-top:14px;padding:11px 13px;border:1px solid #f1cccc;background:#fff1f1;color:#a43b45;border-radius:8px;font-size:11px}
 .analysis-summary{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:18px 0 10px}
 .analysis-summary>div{background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;padding:12px 14px}
+.chart.donut .recharts-tooltip-wrapper{left:8px!important;top:8px!important;transform:none!important;transition:none!important}
 .analysis-summary span,.analysis-summary b{display:block}
 .analysis-summary span{font-size:9px;letter-spacing:.7px;color:#718096;font-weight:700}
 .analysis-summary b{font:700 20px Manrope;color:#1e2d40;margin-top:5px}
@@ -222,6 +223,7 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid 
 .shell[data-theme=dark] .nav-item:hover,.shell[data-theme=dark] .profile-trigger:hover,.shell[data-theme=dark] .settings-trigger:hover{background:#15243a;color:#e8eef8}
 .shell[data-theme=dark] .nav-item.active{background:#172c46;color:var(--accent);box-shadow:inset 2px 0 var(--accent)}
 .shell[data-theme=dark] .plant-card,.shell[data-theme=dark] .metric,.shell[data-theme=dark] .panel,.shell[data-theme=dark] .model-card,.shell[data-theme=dark] .analysis-chart,.shell[data-theme=dark] .validation-summary>div,.shell[data-theme=dark] .quality-footnote{background:#101a2a;border-color:#223147;box-shadow:none}
+.shell[data-theme=dark] .analysis-summary>div{background:#0d1726;border-color:#29394e}
 .shell[data-theme=dark] .topbar{background:#0b1421;border-color:#1c293a}
 .shell[data-theme=dark] .crumb,.shell[data-theme=dark] .panel-title h3,.shell[data-theme=dark] td b,.shell[data-theme=dark] .model-card b,.shell[data-theme=dark] .analysis-chart h4,.shell[data-theme=dark] .analysis-summary b,.shell[data-theme=dark] .validation-summary b{color:#e5edf8}
 .shell[data-theme=dark] .page-head p,.shell[data-theme=dark] .panel-title p,.shell[data-theme=dark] .metric small,.shell[data-theme=dark] .model-card span,.shell[data-theme=dark] .model-card small,.shell[data-theme=dark] .analysis-chart>p,.shell[data-theme=dark] .component-disclaimer,.shell[data-theme=dark] .validation-summary span,.shell[data-theme=dark] .quality-footnote{color:#8b9bb2}
