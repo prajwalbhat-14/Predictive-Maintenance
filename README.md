@@ -53,7 +53,7 @@ npm run dev
 - On-demand XGBoost failure risk, Isolation Forest anomaly and Random Forest RUL analysis
 - Changing the site filter reruns the most recently selected model for that site; manual and periodic refresh update model-backed alerts and maintenance recommendations
 - Information buttons explain dashboard metrics, model outputs and sensor terms, with examples and dismissible, scrollable help
-- Profile and settings controls open editable panels; theme, accent colour, compact layout, reduced motion and local profile details persist in the browser
+- Profile and settings controls open editable panels; light and high-contrast dark themes, accent colour, compact layout, reduced motion and local profile details persist in the browser
 - Data quality and model governance view
 - CSV export and automatic dashboard refresh
 

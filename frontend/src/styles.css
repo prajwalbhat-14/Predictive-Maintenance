@@ -268,3 +268,30 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid 
 .shell[data-theme=dark] .status-legend b{color:#d4deec}
 .shell[data-theme=dark] .profile-trigger:hover{color:#e8eef8}
 @media(max-width:560px){.settings-panel{padding:20px 17px}.settings-footer{align-items:flex-start;flex-direction:column}.settings-footer .btn{align-self:flex-end}}
+
+.shell[data-accent=blue]{--accent-strong:#2563eb}
+.shell[data-accent=teal]{--accent-strong:#0f766e}
+.shell[data-accent=violet]{--accent-strong:#6d28d9}
+.shell[data-accent=amber]{--accent-strong:#a6530b}
+.shell .btn.primary{background:var(--accent-strong,var(--accent));border-color:var(--accent-strong,var(--accent))}
+.shell[data-theme=dark][data-accent=blue]{--accent:#8bbcff;--accent-soft:#172c46}
+.shell[data-theme=dark][data-accent=teal]{--accent:#5ee0d4;--accent-soft:#133333}
+.shell[data-theme=dark][data-accent=violet]{--accent:#c4a5ff;--accent-soft:#2a2140}
+.shell[data-theme=dark][data-accent=amber]{--accent:#ffd080;--accent-soft:#382b19}
+.shell[data-theme=dark] .content{color:#e8eef8}
+.shell[data-theme=dark] .page-head h1,.shell[data-theme=dark] .metric strong,.shell[data-theme=dark] .donut-center b{color:#f1f5fb}
+.shell[data-theme=dark] .brand small,.shell[data-theme=dark] .plant-card small,.shell[data-theme=dark] .user-row small,.shell[data-theme=dark] .nav-label{color:#a5b4c7}
+.shell[data-theme=dark] .updated{color:#a5b4c7}
+.shell[data-theme=dark] .alert-source,.shell[data-theme=dark] .task-source{color:#a5b4c7}
+.shell[data-theme=dark] .model-controls label{color:#c3cede}
+.shell[data-theme=dark] .severity.warning{background:#463a20;color:#ffe08a}
+.shell[data-theme=dark] .severity.critical,.shell[data-theme=dark] .risk-pill.red{background:#482b2b;color:#ff9da5}
+.shell[data-theme=dark] .status.bad{background:#482b2b;color:#ffab9d}
+.shell[data-theme=dark] .status.watch,.shell[data-theme=dark] .risk-pill.yellow{background:#463a20;color:#ffe08a}
+.shell[data-theme=dark] .risk-pill.orange{background:#4b3022;color:#ffc18c}
+.shell[data-theme=dark] .risk-pill.gray,.shell[data-theme=dark] .status.unknown{background:#263449;color:#d0d9e5}
+.shell[data-theme=dark] .component-disclaimer,.shell[data-theme=dark] .quality-footnote,.shell[data-theme=dark] .model-scope{color:#a5b4c7}
+.shell[data-theme=dark] .metric-label>span,.shell[data-theme=dark] .metric-top>span,.shell[data-theme=dark] .analysis-summary span{color:#b7c5d8}
+.shell[data-theme=dark] .alert-text b{color:#e5edf8}
+.shell[data-theme=dark] .donut-center span,.shell[data-theme=dark] .crumb span{color:#a5b4c7}
+.shell[data-theme=dark] .alert-text span,.shell[data-theme=dark] .alert-text p,.shell[data-theme=dark] .task-body span,.shell[data-theme=dark] .task-body p{color:#a5b4c7}
